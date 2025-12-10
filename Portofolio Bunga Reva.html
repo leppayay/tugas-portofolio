@@ -1,0 +1,152 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=deviice-width, intial-scale=1.0" />
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="stylus.css" />
+</head>
+<style>
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+        gap: 1rem;
+    }
+    .project-card {
+        background: #ffc0cb;
+        padding: 1rem;
+        border-radius: 5px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    footer {
+        text-align: center;
+        padding: 1rem;
+        background: #ffc0cb;
+        color: white;
+    }
+    body {
+        font-family: Arial, Sans-serif;
+        margin: 0; padding: 0;
+        background-color: #ac8f78;
+        color: #333;
+    }
+    header {
+        background-color: #ffc0cb;
+        color: white;
+        padding: 2rem;
+        text-align: center;
+    }
+    header img {
+        width: 150px;
+        height: 150px;
+        object-fit: contain;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        margin-bottom: 1rem; 
+    }
+    nav ul {
+        display: flex;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+        background: #ac8f78;
+        list-style: none;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 1rem;
+        display: block;
+    }
+    nav a:hover {
+        background: #ffc0cb;
+    }
+    section {
+        max-width: 800px;
+        margin: auto;
+        padding: 2rem;
+        background: white;
+        margin-bottom: 1rem;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    section img {
+        width: 150px;
+        height: 150px;
+        object-fit: contain;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        margin-bottom: 1rem;
+    }
+</style>
+<body>
+    <header>
+        <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\repaa.jpeg" alt="Foto Profil">
+        <h1>Halo, Saya Bunga Reva Devita</h1>
+        <p>Web Developer . Desainer UI/UX . Freelancer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <p>Saya seorang pengembang web penuh semangat dengan pengalaman membuat situs responsif dan menarik.
+            Saya memiliki ketertarikan besar terhadap solusi digital yang efektif dan estetis.</p>
+    </section>
+
+    <section id="proyek">
+        <h2>Proyek</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Aplikasi To-Do</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Apk To-Do.Pict.jpeg">
+                <p>Aplikasi manajemen tugas berbasis web dengan fitur drag-and-drop.</p>
+            </div>
+            <div class="project-card">
+                <h3>Website Portofolio</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Portofolio.Pict.jpeg">
+                <p>Situs portofolio pribadi interaktif menggunakan HTML, CSS, dAN javaScript.</p>
+            </div>
+            <div class="project-card">
+                <h3>Aplikasi Kalkulator</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Calculator.Pict.jpeg">
+                <p>Aplikasi Kalkulator digunakan sebagai alat bantu menghitung.</p>
+            </div>
+            <div class="project-card">
+                <h3>Aplikasi Sistem Informasi</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Apk Sistem Informasi.Pict.jpeg">
+                <p>Aplikasi Sistem Informasi berguna untuk menata suatu data. sehingga menghasilkan iinformmasi yang akurat.</p>
+            </div>
+            <div class="project-card">
+                <h3>Aplikasi Sistem Mnanajemen Aset</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Apk Sistem Manajemen Aset.Pict.jpeg">
+                <p>Aplikasi Sistem Manajemen Aset digunakan guna membantu menata dan menginventarisasi barang di suatu lembaga.</p>
+            </div>
+            <div class="project-card">
+                <h3>Aplikasi Point Of Sales</h3>
+                <img src="c:\Users\MyBook Hype AMD\Desktop\Bunga Reva Devita\Apk Point Of Sales.Pict.jpeg">
+                <p>Aplikasi Point Of Sales berguna untuk membantu kasir dan owner bidang usaha dalam mencatat penjualan.</p>
+            </div>
+            <!-- Tambahkan kartu proyek lebih banyak di sini -->
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak</h2>
+        <p>Email: <a href="malito:revaabunga@gmail.com">revaabunga@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.instagram.com/xrpaws/profilecard/?igsh=MXcxOTEyOTJ3eXh1dg==" target="_blank">linkedIn.com/in/xrpaws</a></p>
+    </section>
+
+    <footer>
+        <p>0 2025 Bunga Reva Devita. Dibuat di Bangil.</p>
+    </footer>
+    </body>
+    </html>
+
+        
